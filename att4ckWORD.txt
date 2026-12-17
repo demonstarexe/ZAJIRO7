@@ -1,0 +1,1000 @@
+
+cyber attack
+cyber-attack
+hacker
+hackers
+hacked
+hacking
+cybercrime
+cybercriminals
+threat actor
+threat actors
+intrusion
+compromised
+security incident
+cyber incident
+cyber espionage
+cyber warfare
+hacktivist
+hacktivists
+hacktivism
+ransomware
+ransom demand
+ransom payment
+extortion
+double extortion
+data extortion
+encryptor
+decryptor
+leak site
+ransomware-as-a-service
+raas
+data breach
+data leak
+data theft
+stolen data
+leaked data
+exposed database
+records exposed
+credentials stolen
+leaked credentials
+unauthorized access
+exfiltration
+data exfiltration
+database dump
+personal data
+customer data breach
+phishing
+spear phishing
+spear-phishing
+whaling
+smishing
+vishing
+quishing
+business email compromise
+bec scam
+email spoofing
+spoofed
+impersonation
+social engineering
+pretexting
+sim swap
+sim swapping
+credential harvesting
+otp theft
+deepfake scam
+investment scam
+crypto scam
+pig butchering
+romance scam
+tech support scam
+clickfix
+malware
+trojan
+banking trojan
+remote access trojan
+spyware
+stalkerware
+adware
+worm
+rootkit
+bootkit
+keylogger
+backdoor
+botnet
+infostealer
+stealer
+wiper
+dropper
+downloader
+loader
+cryptominer
+cryptojacking
+web shell
+webshell
+fileless
+malicious app
+malicious package
+malicious extension
+malicious code
+command and control
+zero-day
+zero day
+0-day
+n-day
+vulnerability
+vulnerabilities
+security flaw
+actively exploited
+exploit
+exploit kit
+proof-of-concept exploit
+remote code execution
+rce
+privilege escalation
+authentication bypass
+auth bypass
+sql injection
+sqli
+cross-site scripting
+xss
+csrf
+ssrf
+xxe
+path traversal
+directory traversal
+command injection
+code injection
+prompt injection
+deserialization
+buffer overflow
+heap overflow
+use-after-free
+memory corruption
+type confusion
+race condition
+out-of-bounds
+arbitrary file upload
+information disclosure
+sandbox escape
+container escape
+security patch
+emergency patch
+patch tuesday
+misconfiguration
+hardcoded credentials
+default password
+cve
+ddos
+denial-of-service
+denial of service
+brute force
+brute-force
+password spraying
+credential stuffing
+man-in-the-middle
+adversary-in-the-middle
+session hijacking
+cookie theft
+token theft
+mfa bypass
+mfa fatigue
+dns hijacking
+dns poisoning
+bgp hijacking
+arp spoofing
+ip spoofing
+typosquatting
+dependency confusion
+supply chain attack
+watering hole
+drive-by download
+malvertising
+seo poisoning
+lateral movement
+persistence mechanism
+living off the land
+defacement
+website defaced
+account takeover
+skimming
+web skimmer
+magecart
+formjacking
+jackpotting
+apt
+state-sponsored
+nation-state
+lazarus
+kimsuky
+andariel
+bluenoroff
+apt28
+fancy bear
+apt29
+cozy bear
+midnight blizzard
+sandworm
+turla
+gamaredon
+volt typhoon
+salt typhoon
+flax typhoon
+silk typhoon
+mustang panda
+apt41
+apt40
+apt31
+winnti
+charming kitten
+apt35
+apt42
+muddywater
+oilrig
+apt34
+sidewinder
+transparent tribe
+oceanlotus
+apt32
+equation group
+lockbit
+blackcat
+alphv
+cl0p
+clop
+black basta
+akira ransomware
+play ransomware
+qilin
+ransomhub
+medusa ransomware
+rhysida
+bianlian
+hunters international
+inc ransom
+dragonforce
+8base
+royal ransomware
+blacksuit
+conti
+revil
+darkside
+ryuk
+maze ransomware
+wannacry
+notpetya
+babuk
+hive ransomware
+vice society
+cuba ransomware
+ragnar locker
+netwalker
+phobos
+stop djvu
+brain cipher
+interlock
+safepay
+lynx ransomware
+fog ransomware
+cactus ransomware
+emotet
+trickbot
+qakbot
+qbot
+icedid
+pikabot
+bumblebee loader
+darkgate
+latrodectus
+socgholish
+gootloader
+cobalt strike
+sliver
+brute ratel
+metasploit
+mimikatz
+redline stealer
+lumma
+vidar
+raccoon stealer
+stealc
+rhadamanthys
+agent tesla
+formbook
+lokibot
+remcos
+asyncrat
+njrat
+quasar rat
+xworm
+plugx
+shadowpad
+mirai
+gafgyt
+pegasus spyware
+predator spyware
+finspy
+flubot
+anatsa
+xenomorph
+scattered spider
+lapsus$
+shinyhunters
+fin7
+ta505
+killnet
+noname057
+anonymous sudan
+intelbroker
+breachforums
+dark web
+darknet
+initial access broker
+money mule
+crypto theft
+wallet drainer
+exchange hack
+critical infrastructure
+scada
+industrial control system
+operational technology
+iot attack
+router hijack
+firewall flaw
+vpn flaw
+fortinet
+fortigate
+citrix bleed
+ivanti
+palo alto networks
+sonicwall
+cisco asa
+exchange server
+sharepoint
+moveit
+goanywhere
+log4shell
+log4j
+confluence
+vmware esxi
+veeam
+screenconnect
+anydesk
+okta
+snowflake
+active directory
+kubernetes
+cloud breach
+api key leak
+npm package
+pypi
+github actions
+browser extension
+android malware
+ios malware
+macos malware
+linux malware
+windows zero-day
+chrome zero-day
+serangan siber
+peretasan
+peretas
+diretas
+diserang hacker
+kebocoran data
+data bocor
+pencurian data
+jual data
+kejahatan siber
+penipuan online
+penipuan daring
+pemerasan siber
+perangkat lunak berbahaya
+situs diretas
+judi online
+deface
+pembobolan
+dibobol
+pembajakan akun
+akun diretas
+penipuan apk
+apk berbahaya
+bjorka
+bssn
+keamanan siber
+celah keamanan
+kerentanan
+serangan ransomware
+modus penipuan
+cyberattaque
+piratage
+fuite de données
+rançongiciel
+hameçonnage
+cyberangriff
+datenleck
+hackerangriff
+ciberataque
+filtración de datos
+robo de datos
+secuestro de datos
+ataque hacker
+vazamento de dados
+attacco hacker
+violazione dei dati
+cyberaanval
+datalek
+хакерская атака
+кибератака
+утечка данных
+网络攻击
+数据泄露
+黑客
+勒索软件
+サイバー攻撃
+不正アクセス
+情報漏洩
+ランサムウェア
+해킹
+랜섬웨어
+개인정보 유출
+هجوم إلكتروني
+اختراق
+برامج الفدية
+साइबर हमला
+siber saldırı
+veri sızıntısı
+serangan godam
+tấn công mạng
+rò rỉ dữ liệu
+แฮกเกอร์
+incident response
+indicators of compromise
+digital forensics
+cyber threat
+threat intelligence
+security breach
+network breach
+systems offline
+it outage cyber
+sanctions hackers
+hacker arrested
+takedown operation
+infrastructure seized
+hack-and-leak
+pwned
+malspam
+scareware
+cryptolocker
+logic bomb
+sniffing
+eavesdropping
+clickjacking
+tabnabbing
+pharming
+juice jacking
+evil twin
+rogue access point
+bluetooth attack
+side-channel
+spectre
+meltdown
+rowhammer
+firmware attack
+uefi malware
+insider threat
+shadow it
+golden ticket
+pass-the-hash
+pass-the-ticket
+kerberoasting
+dll sideloading
+dll hijacking
+process injection
+powershell attack
+macro malware
+qr code scam
+voice cloning
+ai-powered attack
+llm jailbreak
+data poisoning
+model theft
+oauth abuse
+consent phishing
+device code phishing
+phishing kit
+sms blaster
+fake base station
+skimmer
+carding
+identity theft
+doxxing
+sextortion
+swatting
+cyber heist
+hacking group
+ransomware gang
+malware campaign
+phishing campaign
+data for sale
+security advisory
+
+everest ransomware
+ransomexx
+nitrogen ransomware
+sarcoma ransomware
+funksec
+embargo ransomware
+meow ransomware
+trigona
+monti ransomware
+noescape
+blackbyte
+avaddon
+egregor
+locky
+cerber
+gandcrab
+samsam
+dharma ransomware
+makop
+dridex
+zeus trojan
+ursnif
+gozi
+danabot
+amadey
+smokeloader
+systembc
+netsupport rat
+nanocore
+warzone rat
+darkcomet
+gh0st rat
+havoc framework
+atomic stealer
+amos stealer
+meta stealer
+risepro
+mystic stealer
+banshee stealer
+godfather trojan
+hook malware
+spynote
+joker malware
+triada
+badbox
+aisuru
+raptor train
+stuxnet
+triton malware
+industroyer
+pipedream
+blackenergy
+unc3886
+unc5221
+unc6040
+storm-0558
+storm-1811
+ta577
+fin11
+evil corp
+teampcp
+cyber av3ngers
+handala
+predatory sparrow
+hospital cyberattack
+hospital hacked
+hospital data breach
+hospital ransomware attack
+bank cyberattack
+bank hacked
+bank data breach
+bank ransomware attack
+government cyberattack
+government hacked
+government data breach
+government ransomware attack
+university cyberattack
+university hacked
+university data breach
+university ransomware attack
+school cyberattack
+school hacked
+school data breach
+school ransomware attack
+airline cyberattack
+airline hacked
+airline data breach
+airline ransomware attack
+airport cyberattack
+airport hacked
+airport data breach
+airport ransomware attack
+telecom cyberattack
+telecom hacked
+telecom data breach
+telecom ransomware attack
+insurance cyberattack
+insurance hacked
+insurance data breach
+insurance ransomware attack
+retailer cyberattack
+retailer hacked
+retailer data breach
+retailer ransomware attack
+manufacturer cyberattack
+manufacturer hacked
+manufacturer data breach
+manufacturer ransomware attack
+law firm cyberattack
+law firm hacked
+law firm data breach
+law firm ransomware attack
+city cyberattack
+city hacked
+city data breach
+city ransomware attack
+court cyberattack
+court hacked
+court data breach
+court ransomware attack
+police cyberattack
+police hacked
+police data breach
+police ransomware attack
+military cyberattack
+military hacked
+military data breach
+military ransomware attack
+ministry cyberattack
+ministry hacked
+ministry data breach
+ministry ransomware attack
+utility cyberattack
+utility hacked
+utility data breach
+utility ransomware attack
+pharmacy cyberattack
+pharmacy hacked
+pharmacy data breach
+pharmacy ransomware attack
+clinic cyberattack
+clinic hacked
+clinic data breach
+clinic ransomware attack
+crypto exchange cyberattack
+crypto exchange hacked
+crypto exchange data breach
+crypto exchange ransomware attack
+hotel cyberattack
+hotel hacked
+hotel data breach
+hotel ransomware attack
+casino cyberattack
+casino hacked
+casino data breach
+casino ransomware attack
+library cyberattack
+library hacked
+library data breach
+library ransomware attack
+bank diretas
+serangan siber bank
+kebocoran data bank
+peretasan bank
+ransomware bank
+rumah sakit diretas
+serangan siber rumah sakit
+kebocoran data rumah sakit
+peretasan rumah sakit
+ransomware rumah sakit
+pemerintah diretas
+serangan siber pemerintah
+kebocoran data pemerintah
+peretasan pemerintah
+ransomware pemerintah
+kampus diretas
+serangan siber kampus
+kebocoran data kampus
+peretasan kampus
+ransomware kampus
+sekolah diretas
+serangan siber sekolah
+kebocoran data sekolah
+peretasan sekolah
+ransomware sekolah
+kementerian diretas
+serangan siber kementerian
+kebocoran data kementerian
+peretasan kementerian
+ransomware kementerian
+bumn diretas
+serangan siber bumn
+kebocoran data bumn
+peretasan bumn
+ransomware bumn
+e-commerce diretas
+serangan siber e-commerce
+kebocoran data e-commerce
+peretasan e-commerce
+ransomware e-commerce
+fintech diretas
+serangan siber fintech
+kebocoran data fintech
+peretasan fintech
+ransomware fintech
+maskapai diretas
+serangan siber maskapai
+kebocoran data maskapai
+peretasan maskapai
+ransomware maskapai
+operator seluler diretas
+serangan siber operator seluler
+kebocoran data operator seluler
+peretasan operator seluler
+ransomware operator seluler
+dinas diretas
+serangan siber dinas
+kebocoran data dinas
+peretasan dinas
+ransomware dinas
+windows vulnerability
+linux vulnerability
+macos vulnerability
+android vulnerability
+iphone vulnerability
+chrome vulnerability
+firefox vulnerability
+microsoft vulnerability
+apple vulnerability
+google vulnerability
+cisco vulnerability
+fortinet vulnerability
+vmware vulnerability
+oracle vulnerability
+sap vulnerability
+salesforce vulnerability
+wordpress vulnerability
+router vulnerability
+firewall vulnerability
+vpn vulnerability
+cloud vulnerability
+aws vulnerability
+azure vulnerability
+docker vulnerability
+gitlab vulnerability
+jenkins vulnerability
+apache vulnerability
+nginx vulnerability
+outlook vulnerability
+teams vulnerability
+whatsapp vulnerability
+telegram vulnerability
+zoom vulnerability
+solarwinds vulnerability
+juniper vulnerability
+f5 big-ip vulnerability
+zimbra vulnerability
+atlassian vulnerability
+adobe vulnerability
+qnap vulnerability
+synology vulnerability
+mikrotik vulnerability
+d-link vulnerability
+tp-link vulnerability
+zyxel vulnerability
+linux zero-day
+macos zero-day
+android zero-day
+iphone zero-day
+firefox zero-day
+microsoft zero-day
+apple zero-day
+google zero-day
+cisco zero-day
+fortinet zero-day
+vmware zero-day
+oracle zero-day
+sap zero-day
+salesforce zero-day
+wordpress zero-day
+router zero-day
+firewall zero-day
+vpn zero-day
+cloud zero-day
+aws zero-day
+azure zero-day
+docker zero-day
+gitlab zero-day
+jenkins zero-day
+apache zero-day
+nginx zero-day
+outlook zero-day
+teams zero-day
+whatsapp zero-day
+telegram zero-day
+zoom zero-day
+solarwinds zero-day
+juniper zero-day
+f5 big-ip zero-day
+zimbra zero-day
+atlassian zero-day
+adobe zero-day
+qnap zero-day
+synology zero-day
+mikrotik zero-day
+d-link zero-day
+tp-link zero-day
+zyxel zero-day
+windows flaw
+linux flaw
+macos flaw
+android flaw
+iphone flaw
+chrome flaw
+firefox flaw
+microsoft flaw
+apple flaw
+google flaw
+cisco flaw
+fortinet flaw
+vmware flaw
+oracle flaw
+sap flaw
+salesforce flaw
+wordpress flaw
+router flaw
+cloud flaw
+aws flaw
+azure flaw
+docker flaw
+gitlab flaw
+jenkins flaw
+apache flaw
+nginx flaw
+outlook flaw
+teams flaw
+whatsapp flaw
+telegram flaw
+zoom flaw
+solarwinds flaw
+juniper flaw
+f5 big-ip flaw
+zimbra flaw
+atlassian flaw
+adobe flaw
+qnap flaw
+synology flaw
+mikrotik flaw
+d-link flaw
+tp-link flaw
+zyxel flaw
+windows exploit
+linux exploit
+macos exploit
+android exploit
+iphone exploit
+chrome exploit
+firefox exploit
+microsoft exploit
+apple exploit
+google exploit
+cisco exploit
+fortinet exploit
+vmware exploit
+oracle exploit
+sap exploit
+salesforce exploit
+wordpress exploit
+router exploit
+firewall exploit
+vpn exploit
+cloud exploit
+aws exploit
+azure exploit
+docker exploit
+gitlab exploit
+jenkins exploit
+apache exploit
+nginx exploit
+outlook exploit
+teams exploit
+whatsapp exploit
+telegram exploit
+zoom exploit
+solarwinds exploit
+juniper exploit
+f5 big-ip exploit
+zimbra exploit
+atlassian exploit
+adobe exploit
+qnap exploit
+synology exploit
+mikrotik exploit
+d-link exploit
+tp-link exploit
+zyxel exploit
+windows malware
+iphone malware
+chrome malware
+firefox malware
+microsoft malware
+apple malware
+google malware
+cisco malware
+fortinet malware
+vmware malware
+oracle malware
+sap malware
+salesforce malware
+wordpress malware
+router malware
+firewall malware
+vpn malware
+cloud malware
+aws malware
+azure malware
+docker malware
+gitlab malware
+jenkins malware
+apache malware
+nginx malware
+outlook malware
+teams malware
+whatsapp malware
+telegram malware
+zoom malware
+solarwinds malware
+juniper malware
+f5 big-ip malware
+zimbra malware
+atlassian malware
+adobe malware
+qnap malware
+synology malware
+mikrotik malware
+d-link malware
+tp-link malware
+zyxel malware
+exchange vulnerability
+onedrive vulnerability
+gmail vulnerability
+safari vulnerability
+edge vulnerability
+github vulnerability
+postgresql vulnerability
+mysql vulnerability
+redis vulnerability
+mongodb vulnerability
+php vulnerability
+java vulnerability
+openssl vulnerability
+openssh vulnerability
+kernel vulnerability
+hyper-v vulnerability
+vcenter vulnerability
+citrix vulnerability
+checkpoint vulnerability
+sophos vulnerability
+trend micro vulnerability
+kaspersky vulnerability
+crowdstrike vulnerability
+splunk vulnerability
+grafana vulnerability
+tomcat vulnerability
+drupal vulnerability
+joomla vulnerability
+magento vulnerability
+roundcube vulnerability
+asus vulnerability
+netgear vulnerability
+hikvision vulnerability
+dahua vulnerability
+exchange flaw
+onedrive flaw
+gmail flaw
+safari flaw
+edge flaw
+github flaw
+postgresql flaw
+mysql flaw
+redis flaw
+mongodb flaw
+php flaw
+java flaw
+openssl flaw
+openssh flaw
+kernel flaw
+hyper-v flaw
+vcenter flaw
+citrix flaw
+checkpoint flaw
+sophos flaw
+trend micro flaw
+kaspersky flaw
+crowdstrike flaw
+splunk flaw
+grafana flaw
+tomcat flaw
+drupal flaw
